@@ -45,7 +45,7 @@ sudo udevadm control --reload && sudo udevadm trigger
 
 --min-velocity - N ignores notes softer than N.
 
---vel-keys f1,f2,f3,f4 - taps one key per velocity bucket before the note. This only helps if your game has hotkeys for velocity or volume;
+--vel-keys f1,f2,f3,f4 - taps one key per velocity bucket before the note. This only helps if your game has hotkeys for velocity or volume.
 
 --vel-curve G - adjusts the velocity curve.
 
@@ -69,3 +69,7 @@ Repeated notes sounding once: raise --retrigger.
 # Help
 
 Input ./miditoqwerty --help - for more in-depth info.
+
+# Conclusion
+
+Enjoy :D !
