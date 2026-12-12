@@ -45,7 +45,7 @@ sudo udevadm control --reload && sudo udevadm trigger
 
 --min-velocity - N ignores notes softer than N.
 
---vel-keys f1,f2,f3,f4 - taps one key per velocity bucket before the note. This only helps if your game has hotkeys for velocity or volume; I don't know of one that does.
+--vel-keys f1,f2,f3,f4 - taps one key per velocity bucket before the note. This only helps if your game has hotkeys for velocity or volume;
 
 --vel-curve G - adjusts the velocity curve.
 
